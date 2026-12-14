@@ -11,4 +11,4 @@ Experimenten met visuals om archieven en collecties van het Stadsarchief Amsterd
 
 ## Burgemeesters
 
-## New Amsterdam 
+## New Amsterdam | New Netherlands
