@@ -13,5 +13,9 @@ Experimenten met visuals om archieven en collecties van het Stadsarchief Amsterd
 - [Schema procesgang toelichting Inventaris](rechtbank/rechtbankarchieven-procesgang-schema-toelichting.html)
 
 ## Burgemeesters
-
+- [Groot Memoriaal tijdlijn] (burgemeesters/groot-memoriaal-tijdlijn.png)
+- [Groot Memoriaal in context (burgemeesters/groot-memoriaal-in-context_tepubliceren.html)
+  
 ## New Amsterdam | New Netherlands
+- [New York City Municipal Archives Overview](newamsterdam/NYCMA/PauIinev_collection_overview_EN.html)
+- [New York State Archives Overview](newamsterdam/NYSA_collection_overview_EN.html)
