@@ -8,3 +8,7 @@ Experimenten met visuals om archieven en collecties van het Stadsarchief Amsterd
 - [Schema procesgang](rechtbank/rechtbankarchieven-procesgang-schema.html)
 - [Schema procesgang toelichting LLM](rechtbank/rechtbankarchieven-procesgang-schema-toelichting_alg.html)
 - [Schema procesgang toelichting Inventaris](rechtbank/rechtbankarchieven-procesgang-schema-toelichting.html)
+
+## Burgemeesters
+
+## New Amsterdam 
