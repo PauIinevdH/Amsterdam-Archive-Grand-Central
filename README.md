@@ -3,3 +3,4 @@ Experimenten met visuals om collecties van het Stadsarchief Amsterdam aan elkaar
 ## Notarieel archief
 
 ## Rechtbanken
+- [Overzicht civiele zaken](rechtbank/rechtbankarchief-5061-civiele-zaken.html)
